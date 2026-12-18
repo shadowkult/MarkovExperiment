@@ -1,0 +1,10 @@
+# keep accidents out of the public seed
+.env
+*.env
+*.key
+*.pem
+logs/
+*.log
+.DS_Store
+node_modules/
+__pycache__/
